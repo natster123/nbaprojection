@@ -1,0 +1,5 @@
+{
+  "name": "CourtVision AI",
+  "description": "Advanced NBA projection engine using AI-driven Markov Chain analysis and real-time stats integration.",
+  "requestFramePermissions": []
+}
